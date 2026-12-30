@@ -1,6 +1,6 @@
 <!-- HEADER BANNER -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:0ea5e9&height=175&section=header&text=Arya%20Krishna&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analytics%20%E2%80%A2%20Cloud%20and%20BI%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20CS%20%40%20KIIT%20'27&descAlignY=62&descSize=14&descColor=e2e8f0" alt="Arya Krishna Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:0ea5e9&height=175&section=header&text=Arya%20Krishna&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analytics%20%E2%80%A2%20Cloud%20and%20Business%20Analyst%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20CS%20%40%20KIIT%20'27&descAlignY=62&descSize=13&descColor=e2e8f0" alt="Arya Krishna Banner" />
 </p>
 
 <!-- TYPING TAGLINE -->
