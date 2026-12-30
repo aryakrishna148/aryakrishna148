@@ -193,10 +193,6 @@ I'm **Arya Krishna**, a **Computer Science undergraduate at KIIT University, Bhu
   <a href="mailto:aryakrishnalko@gmail.com"><img src="https://img.shields.io/badge/Email-1e293b?style=flat&logo=gmail&logoColor=e2e8f0" alt="Email" /></a>
 </p>
 
-<p align="center">
-  <sub><i>"Great software is built through continuous learning, thoughtful engineering, and solving meaningful problems."</i></sub>
-</p>
-
 <!-- FOOTER BANNER -->
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:0ea5e9&height=90&section=footer" alt="Footer Banner" />
