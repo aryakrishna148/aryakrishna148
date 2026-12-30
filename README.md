@@ -143,18 +143,6 @@ I'm **Arya Krishna**, a **Computer Science undergraduate at KIIT University, Bhu
 
 ---
 
-## Experience &amp; Campus Leadership
-
-| Role | Organization | Impact |
-|---|---|---|
-| **Data &amp; Business Analytics Trainee** | Skillmanthan *(Summer Training)* | Cleaned &amp; analyzed large datasets with **SQL, Excel &amp; Python**, building structured KPI reports and interactive dashboards. |
-| **Head of Mentorship &amp; Judge Coordinator** | Entrepreneurship Cell (E-Cell), KIIT | Coordinated industry judges &amp; keynote speakers for national events; managed operations, participant comms &amp; Excel tracking workflows. |
-| **Marketing &amp; Tech Lead** | AWS Student Club, KIIT | Led digital growth campaigns and oversaw technical execution, cloud sessions &amp; live event demos. |
-| **Video Editor &amp; Volunteer** | National Service Scheme (NSS), KIIT | Spearheaded community outreach drives and produced multimedia content to amplify social impact. |
-| **Core Organizing Team** | E-Summit · KIIT Fest 8.0 &amp; 9.0 · SDIS | PR &amp; Hospitality Lead for E-Summit, operations for flagship cultural fests, and outreach lead for SDIS. |
-
----
-
 ## Certifications &amp; Achievements
 
 <p align="center">
@@ -164,25 +152,6 @@ I'm **Arya Krishna**, a **Computer Science undergraduate at KIIT University, Bhu
   <img src="https://img.shields.io/badge/Data_%26_Business-Analytics-6366F1?style=for-the-badge" alt="Data Analytics" />
   <img src="https://img.shields.io/badge/AWS_Student_Club-KIIT_Lead-FF9900?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik02Ljc2MyAxMC4wMzZjMCAuMjk2LjAzMi41MzUuMDg4LjcxLjA2NC4xNzYuMTQ0LjM2OC4yNTYuNTc2LjA0LjA2My4wNTYuMTI3LjA1Ni4xODMgMCAuMDgtLjA0OC4xNi0uMTUyLjI0bC0uNTAzLjMzNWMtLjA3Mi4wNDgtLjE0NC4wNzItLjIwOC4wNzItLjA4IDAtLjE2LS4wNC0uMjM5LS4xMTJhMi40NyAyLjQ3IDAgMCAxLS4yODctLjM3NSA2LjE4IDYuMTggMCAwIDEtLjI0OC0uNDcxYy0uNjIyLjczNC0xLjQwNSAxLjEwMS0yLjM0NyAxLjEwMS0uNjcgMC0xLjIwNS0uMTkxLTEuNTk2LS41NzQtLjM5MS0uMzg0LS41OS0uODk0LS41OS0xLjUzMyAwLS42NzguMjM5LTEuMjMuNzI2LTEuNjQ0LjQ4Ny0uNDE1IDEuMTMzLS42MjMgMS45NTUtLjYyMy4yNzIgMCAuNTUxLjAyNC44NDYuMDY0LjI5Ni4wNC42LjEwNC45MTguMTc2di0uNTgzYzAtLjYwNy0uMTI3LTEuMDI5LS4zNzUtMS4yNzctLjI1NS0uMjQ4LS42ODYtLjM2Ny0xLjMwMS0uMzY3LS4yOCAwLS41NjguMDMyLS44NjIuMTAzYTUuNzYgNS43NiAwIDAgMC0uODYyLjI3MmMtLjEyOC4wNTYtLjIyNC4wODgtLjI3Mi4wOTZhLjQ2NS40NjUgMCAwIDEtLjEyOC4wMjRjLS4xMTIgMC0uMTY4LS4wOC0uMTY4LS4yNDh2LS4zOTJjMC0uMTI3LjAxNi0uMjIzLjA1Ni0uMjguMDQtLjA1Ni4xMTItLjExMS4yMjQtLjE2N2E0Ljc5IDQuNzkgMCAwIDEgMS4wMy0uMzU5Yy40MDctLjA4OC44MzgtLjEzNiAxLjMwMS0uMTM2Ljk5IDAgMS43MTYuMjI0IDIuMTcyLjY3MS40NDcuNDQ3LjY3MSAxLjEyNS42NzEgMi4wMzZ2Mi42ODN6bS0zLjAzMy41NzVjLjI2MyAwIC41MzQtLjA0OC44MjItLjE0NC4yODgtLjA5Ni41NDEtLjI3Mi43NS0uNTE5LjEyOC0uMTUuMjE2LS4zMTkuMjYzLS41MTFjLjA0OC0uMTkyLjA3Mi0uNDIzLjA3Mi0uNjk0di0uMzM1Yy0uMjMyLS4wNTYtLjQ3OS0uMTAzLS43MzQtLjEzNmEyMy40IDIzLjQgMCAwIDAtLjc0Mi0uMDQ4Yy0uNTI3IDAtLjkxLjEwNC0xLjE2NS4zMTktLjI1NS4yMTUtLjM3NS41MTEtLjM3NS45MDkgMCAuMzc2LjA5Ni42NTUuMjg3Ljg0Ni4xOTIuMTkxLjQ3MS4yODcuODM4LjI4N3pNMTYuMzggMTEuODJjLS4xNTIgMC0uMjQ4LS4wMjQtLjMwNC0uMDgtLjA1Ni0uMDU2LS4xMDQtLjE2LS4xNDQtLjMwNEwxNC4yNSAzLjkyOGMtLjA0LS4xNTItLjA2NC0uMjU2LS4wNjQtLjMxMiAwLS4xMjguMDY0LS4xOTkuMTkxLS4xOTloLjc4M2MuMTU5IDAgLjI2My4wMjQuMzEyLjA4LjA1Ni4wNDguMDk2LjE1Mi4xMzYuMzA0bDEuMTk3IDQuNzIxIDEuMTE3LTQuNzIxYy4wMzItLjE1Mi4wNzItLjI1Ni4xMjgtLjMwNC4wNTYtLjA1Ni4xNjgtLjA4LjMxOS0uMDhoLjYzOWMuMTYgMCAuMjYyLjAyNC4zMi4wOC4wNTUuMDQ4LjEwMy4xNTIuMTM1LjMwNGwxLjEyNSAzLjc3OSAxLjIzLTQuNzgxYy4wNC0uMTUyLjA4OC0uMjU2LjEzNi0uMzA0LjA1NS0uMDQ4LjE1OS0uMDguMzExLS4wOGguNzQzYy4xMiAwIC4xODMuMDY0LjE4My4xOTkgMCAuMDQtLjAwOC4wOC0uMDE2LjEzNmEuOTUuOTUgMCAwIDEtLjA0OC4xODRsLTEuNzI1IDUuNTI2Yy0uMDQuMTUyLS4wODguMjU2LS4xNDQuMzA0LS4wNTYuMDU2LS4xNTIuMDgtLjMwNC4wOGgtLjY4N2MtLjE1OSAwLS4yNjMtLjAyNC0uMzItLjA4LS4wNTUtLjA1Ni0uMTAzLS4xNTItLjEzNS0uMzExbC0xLjA5NC00LjU1My0xLjA4NSAzLjU0NWMtLjAzMi4xNTktLjA4LjI2My0uMTM2LjMxMS0uMDU2LjA1Ni0uMTY4LjA4LS4zMi4wOGgtLjY4N3pNMTkuMDMgMTYuMjFjLS4zMDQuMjcyLS43MTguNDE1LTEuMjUyLjQxNS0uMjQ3IDAtLjUwMi0uMDMyLS43NTEtLjA4OC0uMjU2LS4wNTYtLjQ0Ny0uMTItLjU3NS0uMTkyLS4xMTItLjA2NC0uMTg0LS4xMjgtLjIxNi0uMTgzYTYuNS42NSAwIDAgMS0uMDQ4LS4yMzJ2LS4zODNjMC0uMTU5LjA1Ni0uMjM5LjE3Ni0uMjM5LjA0OCAwIC4wOTYuMDA4LjE0NC4wMjQuMDQ4LjAxNi4xMTIuMDQ4LjE5MS4wOC4yNTYuMTExLjUyNy4xOTkuODA2LjI1NS4yODcuMDU2LjU2Ny4wOC44NDYuMDguNDQ3IDAgLjc5LS4wNzIgMS4wMzgtLjIyNC4yNDctLjE1Mi4zNzUtLjM2Ny4zNzUtLjY0NyAwLS4xOTEtLjA2NC0uMzUxLS4xODQtLjQ3MS0uMTItLjEyLS4zNTEtLjIyNC0uNjk0LS4zMjdsLS45OTgtLjMxMWMtLjUwMy0uMTU5LS44NzgtLjM5MS0xLjExOC0uNjg3YTEuNjUgMS42NSAwIDAgMS0uMzU5LTEuMDU0YzAtLjMxMS4wNzItLjU3NS4yMDgtLjc5OC4xMzUtLjIyNC4zMTktLjQxNS41NTEtLjU2Ny4yMzEtLjE1Mi40OTUtLjI2My43OTEtLjM0M2EyLjk1IDIuOTUgMCAwIDEgLjk0Mi0uMTI4Yy4xNTIgMCAuMzExLjAwOC40NjMuMDMycy4zMDIuMDQ4LjQ0Ny4wOGMuMTQzLjAzMi4yNzIuMDcyLjM5MS4xMTJzLjIwOC4wNzkuMjYyLjExOWMuMDg4LjA0OC4xNTIuMTAzLjE5Mi4xNi4wNC4wNTUuMDU2LjEyNy4wNTYuMjIzdjMuNTU3eiIvPjwvc3ZnPg==" alt="AWS Student Club" />
   <img src="https://img.shields.io/badge/Decodex_Hackathon-Prelims_Qualifier-8B5CF6?style=for-the-badge" alt="Decodex Hackathon" />
-</p>
-
----
-
-## GitHub Activity
-
-<table>
-  <tr>
-    <td width="65%" align="center" valign="middle">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aryakrishna148&theme=tokyonight" alt="Arya Krishna Profile Summary" />
-    </td>
-    <td width="35%" align="center" valign="middle">
-      <img width="100%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=aryakrishna148&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=a9b1d6&exclude_repo=portfolios" alt="Top Languages" />
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=aryakrishna148&bg_color=1a1b27&color=a9b1d6&line=7aa2f7&point=bb9af7&area=true&area_color=312e81&hide_border=true" alt="Contribution Activity Graph" />
 </p>
 
 ---
