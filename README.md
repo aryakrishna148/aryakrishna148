@@ -119,12 +119,30 @@ I'm **Arya Krishna**, a **Computer Science undergraduate at KIIT University, Bhu
 
 **Languages &amp; Web**
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,mysql,js,html,css,react,vite,nodejs,express&perline=11" alt="Languages and Web" />
+  <img src="https://skillicons.dev/icons?i=python" height="40" alt="Python" title="Python" />
+  <img src="https://skillicons.dev/icons?i=java" height="40" alt="Java" title="Java" />
+  <img src="https://skillicons.dev/icons?i=c" height="40" alt="C" title="C" />
+  <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="MySQL" title="MySQL" />
+  <img src="https://skillicons.dev/icons?i=js" height="40" alt="JavaScript" title="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=html" height="40" alt="HTML5" title="HTML5" />
+  <img src="https://skillicons.dev/icons?i=css" height="40" alt="CSS3" title="CSS3" />
+  <img src="https://skillicons.dev/icons?i=react" height="40" alt="React" title="React" />
+  <img src="https://skillicons.dev/icons?i=vite" height="40" alt="Vite" title="Vite" />
+  <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="Node.js" title="Node.js" />
+  <img src="https://skillicons.dev/icons?i=express" height="40" alt="Express.js" title="Express.js" />
 </p>
 
 **ML, Cloud &amp; Developer Tools**
 <p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,gcp,aws,git,github,vscode,linux&perline=9" alt="ML, Cloud and Tools" />
+  <img src="https://skillicons.dev/icons?i=pytorch" height="40" alt="PyTorch" title="PyTorch" />
+  <img src="https://skillicons.dev/icons?i=tensorflow" height="40" alt="TensorFlow" title="TensorFlow" />
+  <img src="https://skillicons.dev/icons?i=sklearn" height="40" alt="Scikit-learn" title="Scikit-learn" />
+  <img src="https://skillicons.dev/icons?i=gcp" height="40" alt="Google Cloud" title="Google Cloud" />
+  <img src="https://skillicons.dev/icons?i=aws" height="40" alt="AWS" title="AWS" />
+  <img src="https://skillicons.dev/icons?i=git" height="40" alt="Git" title="Git" />
+  <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" title="GitHub" />
+  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="VS Code" title="VS Code" />
+  <img src="https://skillicons.dev/icons?i=linux" height="40" alt="Linux" title="Linux" />
 </p>
 
 **Analytics, Enterprise BI &amp; Data**
